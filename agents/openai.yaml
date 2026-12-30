@@ -1,4 +1,4 @@
 interface:
   display_name: "Zero to Final"
-  short_description: "Trim excess wording and draft history"
-  default_prompt: "Use $zero-to-final to remove draft history and trim unnecessary wording across this change."
+  short_description: "Align docs with code and cut draft history"
+  default_prompt: "Use $zero-to-final to check the docs, specs, and comments against the current implementation and remove unnecessary text."
