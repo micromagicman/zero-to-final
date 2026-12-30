@@ -1,16 +1,18 @@
 ---
 name: zero-to-final
-description: Use after review feedback or a design change to remove traces of discarded drafts from comments, specs, docs, test names, and UI copy.
+description: Use before handoff after exploring alternatives or addressing review feedback. Keep comments, docs, and summaries concise and free of draft history.
 ---
 
 # Zero to Final
 
 **Would you write this if you had built the final design first?**
 
-Review the whole change from the start of the task. Earlier drafts may already be committed.
+Review comments, specs, docs, test names, and UI copy across the whole task, including earlier commits.
 
-Rewrite affected text in its original language. State what happens and why. Drop comparisons, warnings, and phrases like “no longer” that only make sense to someone who saw a draft. Delete redundant comments.
+- Describe the chosen behavior. Omit discarded options, even as warnings or comparisons.
+- Use the fewest words that preserve meaning. Cut repetition and comments that restate the code.
+- Keep necessary rationale, constraints, compatibility notes, migration steps, and intentional history.
 
-Keep real constraints, compatibility notes, migration steps, and intentional history. If unsure, describe verified behavior without guessing what shipped.
+Preserve the original language, behavior, and test coverage.
 
-This pass changes wording only. Preserve behavior and test coverage.
+Report the result, checks, and material limitations briefly.

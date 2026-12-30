@@ -1,4 +1,4 @@
 interface:
   display_name: "Zero to Final"
-  short_description: "Remove discarded drafts from comments and docs"
-  default_prompt: "Use $zero-to-final to check this change for traces of discarded drafts."
+  short_description: "Trim excess wording and draft history"
+  default_prompt: "Use $zero-to-final to remove draft history and trim unnecessary wording across this change."

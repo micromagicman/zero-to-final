@@ -14,4 +14,4 @@ git clone https://github.com/micromagicman/zero-to-final.git ~/.agents/skills/ze
 
 ## One-line rule for `AGENTS.md`
 
-> After each revision, reread the whole change as if you had built the final design first. Remove draft history and keep real constraints.
+> Before handoff, review the whole change as if you had built the final design first. Omit discarded options. Keep only what readers need.
